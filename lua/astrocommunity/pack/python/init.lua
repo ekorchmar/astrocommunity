@@ -91,6 +91,7 @@ return {
     },
     opts = {},
     cmd = "VenvSelect",
+    ft = "python",
   },
   {
     "mfussenegger/nvim-dap",
